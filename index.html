@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>صحيفة طويق</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&display=swap');
+            
+           body {
+                background-image: url('https://vid.alarabiya.net/images/2018/10/29/ea02704e-85cc-4700-9b6c-04d7e4777f10/ea02704e-85cc-4700-9b6c-04d7e4777f10.jpg'); 
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+                margin: 0;
+                padding: 40px 10px; 
+                font-family: 'Almarai', sans-serif;
+            }
+            .container { 
+                max-width: 1200px; 
+                margin: auto; 
+                background: white; 
+                padding: 40px; 
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+                border: 1px solid #e0e0e0;
+                border-radius: 12px; 
+            }
+            header {
+                text-align: center; 
+                padding-bottom: 10px; 
+                margin-bottom: 5px;
+            }
+            .sub-header {
+                border-top: 1px solid #8A6240; 
+                border-bottom: 1px solid #8A6240; 
+                padding: 5px 0; 
+                display: flex; 
+                justify-content: space-between; 
+                font-weight: bold; 
+                margin-bottom: 20px;
+            }
+            .sub-header {
+                color:  #4D2D18;
+            }
+            header p {
+                font-family: 'Almarai', sans-serif;
+                color: #4D2D18;
+            }
+            header h1 {
+                font-size: 80px; 
+                margin: 0; 
+                font-family: 'Almarai', sans-serif; 
+                color: #4D2D18;
+            } 
+            header nav {
+                display: flex; 
+                justify-content: center; 
+                gap: 60px; 
+                background: #102820; 
+                padding: 10px; 
+                margin-bottom: 35px;
+            }
+            nav a {
+                 color: white; 
+                 text-decoration: none; 
+                 font-size: 20px; 
+                 font-weight: bold;
+            }
+            nav a:hover {
+                color: #cab89c;
+            }
+            .hero-section {
+                position: relative;
+                width: 100%;
+                height: 450px;
+                background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('https://vid.alarabiya.net/images/2018/10/29/5557cfff-03f0-48f1-90b2-3ca928118c62/5557cfff-03f0-48f1-90b2-3ca928118c62.jpg?width=1120&format=jpg');
+                background-size: cover;
+                background-position: center;
+                border-radius: 8px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                color: white;
+                margin-bottom: 50px;
+            }
+            .hero-section h2 {
+                font-size: 48px;
+                margin: 0 0 15px 0;
+                font-weight: 700;
+                text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            }
+            .hero-section p {
+                font-family: 'Amiri', serif;
+                font-size: 24px;
+                margin: 0;
+                text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+                font-style: italic;
+            }
+            .homepage-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+                gap: 30px;
+                margin-bottom: 20px;
+            }
+            .paper-intro {
+                border-bottom: 2px double  #D47A43;
+                padding-bottom: 15px;
+                margin-bottom: 25px;
+            }
+            .paper-intro h3 {
+                color: #2A4454;
+                margin: 0 0 8px 0;
+                font-size: 22px;
+            }
+            .paper-intro p {
+                font-size: 18px;
+                color: #555;
+                line-height: 1.7;
+                margin: 0;
+            }
+            .section-card {
+                background: #ffffff;
+                border: 1px solid #e8e3e0;
+                border-radius: 6px;
+                overflow: hidden;
+                box-shadow: 0 4px 10px #2A4454;
+                transition: transform 0.3s ease;
+            }
+            .section-card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 6px 15px  #2A4454;
+            }
+            .section-card-img {
+                width: 100% !important;
+                height: 200px !important;
+                object-fit: cover;
+                margin: 0 !important;
+            }
+            .section-card-body {
+                padding: 25px;
+            }
+            .section-card-body h3 {
+                color: #2A4454;
+                font-size: 22px;
+                margin: 0 0 12px 0;
+            }
+            .section-card-body p {
+                font-family: 'Amiri', serif;
+                font-size: 17px;
+                line-height: 1.6;
+                color: #555;
+                margin-bottom: 20px;
+                text-align: justify;
+            }
+            .explore-link {
+                display: inline-block;
+                color: #D47A43;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 15px;
+                transition: color 0.2s;
+            }
+            .explore-link:hover {
+                color: #764425;
+            }
+
+            .live-gallery {
+                width: 100%; 
+                height: 250px; 
+                position: relative; 
+                overflow: hidden;  
+                margin-bottom: 20px;
+            }
+            .live-gallery img {
+                width: 100%; 
+                height: 100%; 
+                object-fit: cover; 
+                position: absolute; 
+                opacity: 0; 
+                animation: slideShow 12s infinite;
+            }
+            .live-gallery img:nth-child(2) { animation-delay: 4s; }
+            .live-gallery img:nth-child(3) { animation-delay: 8s; }
+
+            @keyframes slideShow {
+                0% { opacity: 0; }
+                10% { opacity: 1; }
+                33% { opacity: 1; }
+                43% { opacity: 0; }
+                100% { opacity: 0; }
+            }
+            footer {
+                margin-top: 60px; 
+                text-align: center; 
+                padding: 20px;  
+                border-top: 1px solid #D47A43; 
+                color: #777;
+            }
+        </style>
+    </head>
+    <body dir="rtl">
+    <div class="container">
+        <header>
+            <h1>طويق</h1>
+            <p>طويق..لأن لكل وجهة حكاية</p>
+            <div class="sub-header">
+                <span>العدد الأول</span>
+                <span>الثلاثاء، 19 مايو 2026</span>
+            </div>
+            <nav>
+                <a href="Destinations.html">وجهاتنا</a>
+                <a href="Events.html">الفعاليات</a>
+                <a href="Accommodation.html">السكن والاقامة</a>
+                <a href="News.html">أخبار</a>
+                <a href="Reports.html">تقارير</a>
+                <a href="Articles.html">مقالات</a>
+                <a href="Heritage_Culture.html">تراث وثقافة</a> 
+            </nav>
+        </header>
+        
+        <main >
+            <section class="hero-section">
+                <h2>صحيفة طويق السياحية</h2>
+                <p>لأن لكل وجهة حكاية.. نروي لكم تفاصيل الأرض والإنسان</p>
+            </section>
+
+            <section class="paper-intro">
+                    <h3>عن صحيفة طويق</h3>
+                    <p>منصة إعلامية سياحية سعودية، تستلهم اسمها من شموخ جبل طويق الراسخ لتنطلق برؤية طموحة توثق الثراء الحضاري وتبرز الوجهات السياحية الاستثنائية في المملكة، راويةً قصة المكان والإنسان بأقلام صحفية مبدعة.</p>
+            </section>
+
+            <div class="homepage-grid">
+                <div class="section-card">
+                    <div class="live-gallery">
+                        <img src="https://static.euronews.com/articles/stories/08/81/70/46/1536x864_cmsv2_da3c2fef-8913-57f4-bbf6-5da05dd509f9-8817046.jpg" alt="جزيرة سندالة">
+                        <img src="https://pbs.twimg.com/media/FjNHkqHWYAELc-5.jpg" alt="جزيرة سندالة">
+                        <img src="https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,c_scale,q_auto/cnnarabic/2023/06/21/images/243367.jpg" alt="جزيرة سندالة">
+                    </div>
+                    <div class="section-card-body">
+                        <h3>جزيرة "سندالة" بصمة سعودية للسياحة الفاخرة وسط علامات تجارية عالمية</h3>
+                        <p>ولي العهد رئيس مجلس الوزراء رئيس مجلس إدارة شركة نيوم. تطوير جزيرة "سندالة"، أولى وجهات نيوم للسياحة البحرية الفاخرة.</p>
+                        <a href="News.html" class="explore-link">اقرأ الاخبار كاملة ←</a>
+                    </div>
+                </div>
+
+                <div class="section-card">
+                    <div class="live-gallery">
+                        <img src="https://kl-alarab.com/wp-content/uploads/2022/12/202298.jpeg" alt= "موسم العلا">
+                        <img src="https://www.estesmarat.com/wp-content/uploads/2022/11/33-2.jpg" alt="موسم العلا">
+                        <img src="https://ar.timeoutjeddah.com/cloud/artimeoutjeddah/2023/01/26/Alula-Skies-Festival-1024x768.jpg" alt="موسم العلا">
+                    </div>
+                    <div class="section-card-body">
+                        <h3>موسم العلا </h3>
+                        <p>يُعد موسم العلا من أهم المواسم الثقافية والسياحية في السعودية، ويُقام في منطقة العلا التاريخية.</p>
+                        <a href="Events.html" class="explore-link"> استكشف الفعاليات الحالية </a>
+                    </div>
+                </div>
+
+                <div class="section-card">
+                    <div class="live-gallery">
+                        <img src="https://www.forbes.com.au/wp-content/uploads/2025/08/image_0dc360.png?resize=300" alt= "Shebara Resort">
+                        <img src="https://archup.net/wp-content/uploads/2025/03/Shebara-Resort-in-Saudi-Arabia6.jpg" alt="Shebara Resort">
+                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/705589836.jpg?k=c86f15dd2641f68eb248637bd3c92686a62241d550e6f64f382bf9dfda022508&o=" alt="Shebara Resort">
+                    </div>
+                    <div class="section-card-body">
+                        <h3> Shebara Resort</h3>
+                        <p>دليلك الشامل لأفخم الفنادق والمنتجعات البيئية والمخيمات التراثية التي تمنحك تجربة استرخاء أصيلة بعبق الضيافة السعودية.</p>
+                        <a href="Accommodation.html" class="explore-link">تصفح المنتجعات والفنادق ←</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; جميع الحقوق محفوظة - 2026 - صحيفة طويق</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>صحيفة طويق- تراث وثقافة</title>
+        <style>
+             @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:wght@400;700&display=swap');
+            
+           body {
+                background-image: url('https://vid.alarabiya.net/images/2018/10/29/ea02704e-85cc-4700-9b6c-04d7e4777f10/ea02704e-85cc-4700-9b6c-04d7e4777f10.jpg'); 
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+                margin: 0;
+                padding: 40px 10px; 
+                font-family: 'Almarai', sans-serif;
+            }
+            .container { 
+                max-width: 1200px; 
+                margin: auto; 
+                background: white; 
+                padding: 40px; 
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+                border: 1px solid #e0e0e0;
+                border-radius: 12px; 
+            }
+            header {
+                text-align: center; 
+                padding-bottom: 10px; 
+                margin-bottom: 5px;
+            }
+            .sub-header {
+                border-top: 1px solid #8A6240; 
+                border-bottom: 1px solid #8A6240; 
+                padding: 5px 0; 
+                display: flex; 
+                justify-content: space-between; 
+                font-weight: bold; 
+                margin-bottom: 20px;
+            }
+            .sub-header {
+                color:  #4D2D18;
+            }
+            header p {
+                font-family: 'Almarai', sans-serif;
+                color: #4D2D18;
+            }
+            header h1 {
+                font-size: 80px; 
+                margin: 0; 
+                font-family: 'Almarai', sans-serif; 
+                color: #4D2D18;
+            } 
+            header nav {
+                display: flex; 
+                justify-content: center; 
+                gap: 60px; 
+                background: #102820; 
+                padding: 10px; 
+                margin-bottom: 35px;
+            }
+            nav a {
+                 color: white; 
+                 text-decoration: none; 
+                 font-size: 20px; 
+                 font-weight: bold;
+            }
+            nav a:hover {
+                color: #cab89c;
+            }
+            .main-report {
+                background: #fdfcfb; 
+                border: 1px solid #e8e3e0; 
+                padding: 30px; 
+                border-radius: 8px; 
+                margin-bottom: 40px;
+            }
+            .main-report-img {
+                width: 100% !important; 
+                height: 354px !important; 
+                object-fit: cover; 
+                border-radius: 6px; 
+                margin-bottom: 20px !important;
+                box-shadow: 0 4px 15px #2A4454;
+            }
+            .main-report h3 {
+                color: #2A4454; 
+                font-size: 24px; 
+                margin-top: 0; 
+                border-bottom: 1px solid #e8e3e0; 
+                padding-bottom: 10px;
+            }
+            .main-report h4 {
+                color: #2A4454; 
+                margin: 20px 0 10px 0;
+            }
+            .news-p {
+                font-family: 'Amiri', serif; 
+                font-size: 19px; 
+                line-height: 1.8; 
+                color: #292e31; 
+                text-align: justify; 
+                margin-bottom: 15px;
+            }
+            .destinations-list {
+                margin: 20px 0; 
+                padding: 0; 
+                list-style: none;
+            }
+            .destinations-list li {
+                font-family: 'Amiri', serif; 
+                font-size: 18px; 
+                padding: 10px 15px; 
+                margin-bottom: 10px; 
+                background: #fff; 
+                border-right: 4px solid #D47A43; 
+                box-shadow: 0 2px 1px #2A4454;
+            }
+            .stat-box {
+                background-color: #D47A43; 
+                color: white; 
+                border-radius: 6px; 
+                padding: 20px; 
+                margin: 25px 0; 
+                display: flex; 
+                align-items: center; 
+                gap: 20px;
+            }
+            .stat-number {
+                font-size: 36px; 
+                font-weight: bold;  
+                padding-left: 20px; 
+                white-space: nowrap;
+            }
+            .stat-pa {
+                font-size: 16px; 
+                line-height: 1.6;
+            }
+            .editorial-row {
+                display: grid; 
+                grid-template-columns: 1fr 1fr; 
+                gap: 40px; 
+                margin-bottom: 50px; 
+                padding-bottom: 40px; 
+                border-bottom: 1px solid #e8e3e0;
+            }
+            .quote-column {
+                background: #fff; 
+                border-left: 1px solid #e8e3e0; 
+                padding-left: 20px;
+            }
+            .quote-card {
+                background: #f4efed;
+                padding: 20px;
+                border-radius: 6px;
+                border-right: 5px solid  #D47A43;
+                font-style: italic;
+                margin: 15px 0;
+            }
+            .quote-card p {
+                margin: 0; 
+                font-size: 18px; 
+                color: #2A4454;
+            }
+            .r-img {
+                width: 100% !important; 
+                height: 330px !important; 
+                object-fit: cover; 
+                border-radius: 6px; 
+                margin-bottom: 15px !important;
+                box-shadow: 0 4px 7px #2A4454;
+            }
+            .event-column {
+                background: #fff;
+            }
+            .event-column h3{
+                color: #2A4454; 
+                font-size: 22px; 
+                margin: 5px 0 15px 0;
+            }
+            .festival-section {
+                background: #fff;
+                margin-top: 30px;
+            }
+            .festival-header {
+                background: #D47A43; 
+                color: white; 
+                padding: 30px; 
+                border-radius: 8px 8px 0 0; 
+                text-align: center;
+            }
+            .festival-header h3 { 
+                font-size: 28px; 
+                margin: 0 0 10px 0; 
+            }
+            .festival-header p {
+                margin: 0; 
+                font-size: 18px; 
+                font-family: 'Amiri', serif;
+            }
+            .sub-events-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 25px;
+                padding: 30px 0;
+                align-items: start;
+            }
+            .sub-event-card {
+                background: #fff; 
+                border: 1px solid #e8e3e0; 
+                border-radius: 6px; 
+                overflow: hidden;
+                box-shadow: 0 2px 5px  #2A4454; 
+                transition: transform 0.2s;
+            }
+            .sub-event-card:hover { 
+                transform: translateY(-3px); 
+            }
+            .sub-event-card img {
+                width: 100% !important;
+                height: 180px !important;
+                object-fit: cover;
+                margin: 0 !important;
+            }
+            .sub-event-card-content {
+                padding: 20px;
+            }
+            .sub-event-card-content p {
+                font-size: 17px; 
+                color: #292e31;
+            }
+            .sub-event-card h4 { 
+                color:  #4C6444; 
+                font-size: 19px; 
+                margin: 0 0 10px 0; 
+            }
+            .sub-event-card .sub-title {
+                color: #4D2D18; 
+                font-size: 14px; 
+                font-weight: bold; 
+                margin-bottom: 10px; 
+            }
+            .source-link-wrapper {
+                margin-top: 25px; 
+                padding-top: 15px; 
+                border-top: 1px dashed #e8e3e0; 
+                text-align: left;
+            }
+            .source-btn {
+                display: inline-block; 
+                background-color: #fff; 
+                color: #D47A43; 
+                border: 1px solid #D47A43; 
+                padding: 8px 18px; 
+                font-size: 15px; 
+                font-weight: bold; 
+                text-decoration: none; 
+                border-radius: 4px; 
+                transition: all 0.2s ease;
+            }
+            .source-btn:hover {
+                background-color: #D47A43; 
+                color: #fff;
+            }
+            
+            footer {
+                margin-top: 60px; 
+                text-align: center; 
+                padding: 20px;  
+                border-top: 1px solid #D47A43; 
+                color: #777;
+            }
+        </style>
+    </head>
+    <body dir="rtl">
+    <div class="container">
+        <header>
+            <h1>طويق</h1>
+            <p>طويق..لأن لكل وجهة حكاية</p>
+            <div class="sub-header">
+                <span>العدد الأول</span>
+                <span>الثلاثاء، 19 مايو 2026</span>
+            </div>
+            <nav>
+                <a href="index.html">الصفحة الرئيسية</a>
+                <a href="Destinations.html">وجهاتنا</a>
+                <a href="Events.html">الفعاليات</a>
+                <a href="Accommodation.html">السكن والاقامة</a>
+                <a href="News.html">أخبار</a>
+                <a href="Reports.html">تقارير</a>
+                <a href="Articles.html">مقالات</a>
+            </nav>
+        </header>
+
+        <main>
+            <section>                
+                <div class="main-report">
+                    <img src="https://mostaql.hsoubcdn.com/uploads/portfolios/2994794/65c9dbe46ab9c/Slide1.JPG" alt="رؤية 2030" class="main-report-img">                    
+                    <h3>المملكة العربية السعودية.. عمق تاريخي وحضاري يدعم رؤية 2030</h3>
+                    <p class="news-p">تُعد المملكة العربية السعودية من أغنى الدول بالمواقع التراثية والثقافية التي تعكس عمقها التاريخي والحضاري، حيث تمتلك إرثًا يمتد لآلاف السنين، بدءًا من الحضارات القديمة مرورًا بالعصر الإسلامي وحتى الدولة السعودية الحديثة. وقد ساهم هذا التنوع التاريخي في جعل السياحة الثقافية والتراثية أحد أهم القطاعات التي تدعم رؤية المملكة 2030.</p>     
+                    <h4 style="color: #2A4454; margin: 20px 0 10px 0;">ومن أبرز الوجهات التاريخية في المملكة:</h4>
+                    <ul class="destinations-list">
+                        <li><strong>العلا:</strong> تضم آثار الحضارة النبطية ومدائن صالح المسجلة ضمن قائمة اليونسكو للتراث العالمي.</li>
+                        <li><strong>حي الطريف:</strong> يُمثل مهد الدولة السعودية الأولى وأحد أهم المواقع التاريخية في المملكة.</li>
+                        <li><strong>جدة التاريخية:</strong> تعكس الطابع المعماري الحجازي القديم وتاريخ التجارة والحج عبر البحر الأحمر.</li>
+                    </ul>
+                    <p class="news-p">وخلال السنوات الأخيرة شهد قطاع السياحة التراثية نموًا ملحوظًا، مدعومًا بالمهرجانات الثقافية والفعاليات التاريخية مثل موسم الدرعية وشتاء طنطورة، والتي ساهمت في جذب الزوار من داخل المملكة وخارجها.</p>
+                    <div class="stat-box">
+                        <div class="stat-number">28.9 مليون سائح</div>
+                        <div class="stat-pa">كشفت تقارير وزارة السياحة السعودية عن ارتفاع أعداد السياح المحليين خلال عام 2026، حيث وصل عددهم إلى نحو 28.9 مليون سائح خلال الربع الأول فقط، مع زيادة واضحة في الإنفاق السياحي المحلي، مما يعكس تنامي اهتمام المجتمع بالسياحة الثقافية والتراثية داخل المملكة.</div>
+                    </div>
+                    <p class="news-p">وتسعى المملكة إلى تعزيز مكانتها كوجهة سياحية عالمية من خلال تطوير المواقع التاريخية، وتحسين البنية التحتية، وربط التراث بالأنشطة الثقافية والترفيهية الحديثة، ضمن مستهدفات رؤية السعودية 2030.</p>
+                </div>
+                <div class="editorial-row">                    
+                    <div class="quote-column">
+                        <img src="https://www.arabiyat.com/sites/default/files/176830_1403347927_3969.jpg" alt="الأمير سلطان بن سلمان" class="r-img">
+                        <h3>الأمير سلطان بن سلمان: الملك سلمان هو الداعم الأول لقضايا التراث الوطني</h3>
+                        <p class="news-p">أكد رئيس الهيئة العامة للسياحة والتراث الوطني الأمير سلطان بن سلمان، أن خادم الحرمين الشريفين الملك سلمان بن عبدالعزيز هو الراعي والداعم الأول لقضايا التراث الوطني والبعد الحضاري للمملكة.</p>                        
+                        <div class="quote-card">
+                            <p class="news-p">"نحن أُمة نعيش على أرض صلبة من القِيَم والتاريخ والثقافة، ونحن نمر بمرحلة استثنائية في تاريخ التنقيب واكتشاف الآثار بالمملكة.. منذ أن خُلقت البشرية وهذه الأرض مستهدفة وستبقى مستهدفة، ورجالها يبنون ويحمون ويواصلون التنمية".</p>
+                        </div>
+                        <p class="news-p">- جاء ذلك خلال المؤتمر الصحفي للإعلان عن تفاصيل ملتقى آثار المملكة العربية السعودية.</p>
+                    </div>
+
+                    <div class="event-column">
+                        <img src="https://cdnx.premiumread.com/?url=https://akhbaar24.com/akhbar24/uploads/images/2026/01/12/9507761.jpg&w=1030&q=95&f=webp&t=1" alt="فعاليات الجوف" class="r-img">   
+                        <h3>انطلاق فعاليات تعزيز الموروث الثقافي والاجتماعي بمنطقة الجوف</h3>
+                        <p class="news-p">انطلق في منطقة الجوف فعاليات تعزيز الموروث الثقافي في المنطقة، التي تنظمها جمعية الأدب والأدباء، بمشاركة جمعية الملك عبدالعزيز النسائية، وذلك في أربعة مجالات متنوعة تشمل الجوانب الثقافية والشعبية والاجتماعية والتسويقية في حديقة الديدحان بمدينة سكاكا.</p>
+                        <p class="news-p">تضمنت الفعاليات تنظيم أمسيات شعرية، وفقرات شعبية جوفية، إلى جانب عرض منتجات الأسر المنتجة، وتقديم فن الربابة، ومشاركة حرفيات السدو والمشغولات اليدوية، وسوق متكامل لعرض منتجات الفنون التشكيلية.</p>
+                        <p class="news-p" style="background: #fafafa; padding: 12px; border-radius: 4px; font-size: 17px;"><strong>أهداف الفعالية:</strong> ربط النشء بالموروث الثقافي والاجتماعي لمنطقة الجوف، وإبراز المبدعين والمبدعات، وصناعة تجربة ثقافية متكاملة للزوار، إضافةً إلى دعم وتمكين الأسر المنتجة بتوفير منافذ بيع لتسويق منتجاتها.</p>
+                    </div>
+                </div>
+                <div class="festival-section">
+                    <div class="festival-header">
+                        <h3>موسم شتاء طنطورة 2026</h3>
+                        <p>استكشاف سحر الطبيعة، وعراقة التاريخ، وجمال التفاصيل في العلا</p>
+                    </div>                    
+                    <div style="padding: 25px 25px 0 25px;">
+                        <p class="news-p">مع اعتدال درجات الحرارة، تستقبل العلا زوّارها في موسم «شتاء طنطورة» في أجمل فصول السنة. يستمدّ المهرجان اسمه من «الطنطورة» وهي الساعة الشمسية التراثية في قلب البلدة القديمة، التي اعتاد أهالي العلا على الاجتماع حولها في كل عام لتحديد بداية موسم الزراعة. يستمرّ هذا الاحتفال التراثي لعدة أسابيع ليقدّم تجارب ثقافية أصيلة وفنون الطهي في الهواء الطلق.</p>
+                    </div>
+                    <div class="sub-events-grid">                        
+                        <div class="sub-event-card">
+                            <img src="https://static.hiamag.com/inline-images/%D8%B9%D8%B1%D9%88%D8%B6%20%D8%B4%D8%B1%D9%81%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%81%D9%8A%20%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86%20%D8%B4%D8%AA%D8%A7%D8%A1%20%D8%B7%D9%86%D8%B7%D9%88%D8%B1%D8%A9_0.jpg" alt="شرفات طنطورة">
+                            <div class="sub-event-card-content">
+                                <h4>شرفات طنطورة</h4>
+                                <div class="sub-title">عروض موسيقى مباشرة</div>
+                                <p class="news-p" >أجواء فنية فريدة يعيشها أهالي العلا وضيوفها، مع ألحان موسيقية حية يعزفها الفنانون من شرفات المباني التراثية.</p>
+                            </div>
+                        </div>
+
+                        <div class="sub-event-card">
+                            <img src="https://details.sa/ar/wp-content/uploads/2026/01/cTFhnJeSZmS3yJpEVfTX10UMVIiyu6XMrmU7G5y3.jpg" alt="كرنفال المنشية">
+                            <div class="sub-event-card-content">
+                                <h4>كرنفال المنشية</h4>
+                                <div class="sub-title">أجواء احتفالية لجميع الأعمار</div>
+                                <p class="news-p" >تجربة مفعمة بالحياة تستحضر ذكريات الطفولة في ساحة المنشية، مع ألعاب وعروض حية يتشارك فيها أفراد العائلة.</p>
+                            </div>
+                        </div>
+
+                        <div class="sub-event-card">
+                            <img src="https://static.hiamag.com/styles/1200x600/public/2023-12/image001.jpg?h=96eb95f7&itok=twb2Dd0w" alt="الحفلات الموسيقية في العلا">
+                            <div class="sub-event-card-content">
+                                <h4>الحفلات الموسيقية</h4>
+                                <div class="sub-title">عروض حية في مواقع استثنائية</div>
+                                <p class="news-p">استمتع بعروض موسيقية عالمية بضيافة أبرز معالم العلا، تجمع بروعة بين سحر الموسيقى وأصالة المكان والتاريخ.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="source-link-wrapper">
+                        <a href="https://vision2030.ai/ar/sectors/tourism/heritage-tourism/?utm_source=chatgpt.com" target="_blank" class="source-btn">إقرأ المزيد عن مواقع التراث العالمي لهيئة السياحة  السعودية:رؤية 2030 </a>
+                    </div>
+            </section>
+        </main>
+    
+        <footer>
+            <p>&copy; جميع الحقوق محفوظة - 2026 - صحيفة طويق</p>
+        </footer>
+    </div>    
+    </body>
+</html>

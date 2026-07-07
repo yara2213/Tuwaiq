@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>صحيفة طويق-وجهاتنا</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=swap');
+            body {
+                background-image: url('https://vid.alarabiya.net/images/2018/10/29/ea02704e-85cc-4700-9b6c-04d7e4777f10/ea02704e-85cc-4700-9b6c-04d7e4777f10.jpg'); 
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+                margin: 0;
+                padding: 40px 10px; 
+                font-family: 'Almarai', sans-serif;
+            }
+            .container { 
+                max-width: 1200px; 
+                margin: auto; 
+                background: white; 
+                padding: 40px; 
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+                border: 1px solid #e0e0e0;
+                border-radius: 12px; 
+            }
+            header {
+                text-align: center; 
+                padding-bottom: 10px; 
+                margin-bottom: 5px;
+            }
+            .sub-header {
+                border-top: 1px solid #8A6240; 
+                border-bottom: 1px solid #8A6240; 
+                padding: 5px 0; 
+                display: flex; 
+                justify-content: space-between; 
+                font-weight: bold; 
+                margin-bottom: 20px;
+            }
+            .sub-header {
+                color:  #4D2D18;
+            }
+            header p {
+                font-family: 'Almarai', sans-serif;
+                color: #4D2D18;
+            }
+            header h1 {
+                font-size: 80px; 
+                margin: 0; 
+                font-family: 'Almarai', sans-serif; 
+                color: #4D2D18;
+            } 
+            header nav {
+                display: flex; 
+                justify-content: center; 
+                gap: 60px; 
+                background: #102820; 
+                padding: 10px; 
+                margin-bottom: 35px;
+            }
+            nav a {
+                 color: white; 
+                 text-decoration: none; 
+                 font-size: 20px; 
+                 font-weight: bold;
+            }
+            nav a:hover {
+                color: #cab89c;
+            }
+            main p{
+                font-size: 24px;
+                font-weight: bold;
+                color: #2A4454;
+                margin-bottom: 20px;
+            }
+            .vertical-cards-container {
+                display: flex;
+                flex-direction: column; 
+                gap: 25px; 
+                margin-top: 30px;
+            }
+            .horizontal-cards-container {
+                display: grid;  
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));  
+                gap: 20px; 
+                margin-top: 30px;
+            }
+            .destination-card {
+                background-color: #ffffff; 
+                border: 1px solid #e0e0e0;
+                border-top: 6px solid #D47A43; 
+                padding: 25px;border-radius: 6px;
+                box-shadow: 0 4px 10px #2A4454;
+                transition: transform 0.2s ease;
+                display: flex; 
+                flex-direction: column;
+            }
+
+            .destination-card:hover {
+                transform: translateY(-5px); 
+            }
+
+            .destination-card h5 {
+                font-family: 'Almarai', sans-serif; 
+                font-size: 20px;  color: #456980;  
+                margin: 0 0 15px 0;
+            }
+            .destination-card p {
+                font-family: 'Amiri', serif; 
+                color: #555;
+                font-size: 18px;
+                line-height: 1.7; 
+                margin: 0; 
+                text-align: justify;
+            }
+            .destination-card img {
+                width: 100%; 
+                height: 180px; 
+                object-fit: cover; 
+                border-radius: 4px; 
+                margin-bottom: 15px;
+            }
+            .interview-block {
+                background-color: #fcfcfc; 
+                border-right: 4px solid #D47A43; 
+                padding: 20px 25px; 
+                margin: 25px 0; 
+                border-radius: 4px;
+            }
+            .interview-block p {
+                font-size: 20px;
+                color: #555; 
+            }
+            .quick-guide {
+                background-color: #fffbfb; 
+                border: 1px dashed #2A4454; 
+                padding: 25px; 
+                margin-top: 40px; 
+                border-radius: 6px;
+            }
+            .quick-guide li {
+                margin-bottom: 20px; 
+                line-height: 1.8; 
+                list-style-type: none;
+                color: #555;
+            }
+            footer {
+                margin-top: 60px; 
+                text-align: center; 
+                padding: 20px;  
+                border-top: 1px solid #D47A43; 
+                color: #777;
+            }
+            
+
+        </style>
+    </head>
+    <body dir="rtl">
+    <div class="container">
+        <header>
+            <h1>طويق</h1>
+            <p>طويق..لأن لكل وجهة حكاية</p>
+            <div class="sub-header">
+                <span>العدد الأول</span>
+                <span>الثلاثاء، 19 مايو 2026</span>
+            </div>
+             <nav>
+                <a href="index.html">الصفحة الرئيسية</a>
+                <a href="Events.html">الفعاليات</a>
+                <a href="Accommodation.html">السكن والاقامة</a>
+                <a href="News.html" >أخبار</a>
+                <a href="Reports.html">تقارير</a>
+                <a href="Articles.html">مقالات</a>
+                <a href="Heritage_Culture.html">تراث وثقافة</a> 
+            </nav>
+
+
+        </header>
+        <main>
+            <p> وجهات المملكة السياحية.. تمازج فريد بين كنوز التاريخ ورؤية المستقبل</p>
+            <section>
+                <div class="horizontal-cards-container">
+                <div class="destination-card">
+                <img src="https://blessedbulletin.com/wp-content/uploads/2024/07/What-is-Saudi-Vision-2030-1-696x464.webp" alt="الرياض 2030">
+                <h5>الرياض - مندوبنا الخاص:</h5>
+                <p>تستمر المملكة العربية السعودية في تعزيز مكانتها كوجهة سياحية رائدة على خارطة العالم، حيث تقدم "دليلاً سياحياً" ثرياً يجمع بين عبق التراث النبيل وأحدث تقنيات المستقبل، وذلك ضمن مستهدفات <strong>رؤية 2030</strong> الرامية لتنويع الاقتصاد الوطني وتعريف العالم بكنوز المملكة.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="https://cairoscene.com/Content/Admin/Uploads/Articles/ArticlesMainPhoto/1164164/8f997893-9e26-4eb3-bdfd-02ed6cb810fc.jpg" alt="الدرعية">
+                    <h5>الدرعية والسمحانية: روح الأصالة</h5>
+                    <p>لبداية من قلب العاصمة، حيث تبرز <b>"الدرعية"</b> كأيقونة تاريخية تجسد مهد الدولة السعودية الأولى، وتحديداً في <i>حي الطريف التاريخي</i> الذي يفتح أبوابه لزوار <b>"موسم الدرعية"</b> لاستكشاف التراث المعماري الفريد. وبجوارها، تبرز 
+                    <b>"السمحانية"</b> كوجهة سياحية وثقافية تعيد إحياء هوية البيوت الطينية القديمة بلمسة عصرية، موفرةً للزوار مساحات فنية ومطاعم تحاكي روح الماضي بأسلوب الحاضر.</p>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://img.youm7.com/ArticleImgs/2021/1/4/106532-Eq4-T-YXAAIK3X4.jpg" alt="قاعة مرايا">
+                    <h5>العلا: المتحف المفتوح</h5>
+                    <p>وفي شمال غرب المملكة، تواصل <b>"العلا"</b> سحر العالم بكونها <i>"أكبر متحف حي مفتوح"</i>، حيث تلتقي النقوش النبطية في موقع <b>"الحِجر" الأثري</b> مع الإبداع المعماري لـ <b>"قاعة مرايا"</b>. وتستهدف المنطقة جذب <strong>2 مليون زائر سنوياً</strong>، مقدمةً تجربة فريدة تجمع بين السياحة الثقافية والمغامرات الجبلية تحت سماء مرصعة بالنجوم.</p>
+                </div>
+
+                <div class="destination-card">
+                    <img src="https://img.magnific.com/premium-photo/neom-cityhigh-tech-neom-architectureinfrastructureseamless-integration-technology-natural-landscape_968517-97979.jpg" alt="نيوم والبحر الأحمر: بوابة المستقبل">
+                    <h5>نيوم والبحر الأحمر: بوابة المستقبل</h5>
+                    <p>وعلى امتداد ساحل البحر الأحمر، تبرز مشاريع <b>"نيوم"</b> العملاقة، وفي مقدمتها جزيرة <b>"سندالة"</b> التي بدأت باستقبال طلائع زوارها لعام <b>2026</b> كأول وجهة للسياحة البحرية الفاخرة، مدعومة بمرسى عالمي يضم <b>86 رصيفاً</b> لليخوت. وبالتوازي مع ذلك، يتألق <b>"مشروع البحر الأحمر"</b> كقائد للسياحة المتجددة، حيث يضم أكثر من <strong>90 جزيرة بكر</strong>
+                     تدار بالكامل بالطاقة النظيفة، موفراً تجربة استجمام عالمية تحافظ على التوازن البيئي.</p>
+                </div>
+                </div>
+            </section>
+            <p><br/><br/>لقاء خاص | المستشارة السياحية سارة المنصور: "الوجهات السعودية تتصدر المشهد العالمي بتنوعها التاريخي والمستقبلي"</p>
+            <section>
+                <div class="interview-block">
+                    <p>حاورتها: المحررة الصحفية</p>
+                    <p>مع تزايد الإقبال العالمي على استكشاف كنوز المملكة، التقينا بالمستشارة السياحية <b>سارة المنصور</b>، لنسلط الضوء على سر جاذبية "دليل الوجهات" السعودي الذي بات حديث المسافرين في عام <b>2026</b>.</p>
+                    <br />
+                    <p><strong>س: نبدأ من العاصمة، كيف نجحت الدرعية و"السمحانية" في جذب السياح الباحثين عن الأصالة?</strong></p>
+                    <p><b>سارة المنصور:</b> السر يكمن في <i>"التجربة الحية"</i>. في <b>الدرعية</b>، وتحديداً <b>حي الطريف</b>، يعيش الزائر قصة تأسيس الدولة، بينما تأتي وجهة <b>"السمحانية"</b> لتقدم هذا التراث بقالب عصري وروح فنية، حيث تلتقي المقاهي والمطاعم ذات الطابع النجدي بالبيوت الطينية العريقة، وهذا التنوع هو ما يبحث عنه السائح اليوم.</p>               
+                    <br />
+                    <p><strong>س: وماذا عن "العلا"؟ كيف تحولت إلى أيقونة عالمية للسياحة الثقافية؟</strong></p>
+                    <p><b>سارة المنصور:</b> <b>العلا</b> هي حجر الزاوية في السياحة السعودية. إن نجاح الهيئة الملكية للعلا في استهداف <strong>2 مليون زائر سنوياً</strong> جاء نتيجة الجمع بين صون المواقع الأثرية مثل <b>"الحِجر"</b> وبين الابتكار المعماري مثل <b>"قاعة مرايا"</b>، مما جعلها وجهة لا تكتمل زيارة المملكة بدونها.</p>                   
+                    <br />
+                    <p><strong>س: بالانتقال إلى المشاريع الكبرى، ما هو الانطباع الأول لزوار "سندالة" و"البحر الأحمر"؟</strong></p>
+                    <p><b>سارة المنصور:</b> الانطباع هو <i>"الذهول"</i>. جزيرة <b>"سندالة"</b> في <b>نيوم</b> أصبحت الملاذ الأول لهواة الإبحار الفاخر بمرسى يضم <b>86 رصيفاً</b> لليخوت. أما وجهة <b>"البحر الأحمر"</b>، فهي نموذج عالمي للسياحة المستدامة؛ فكونك تقيم في منتجع يدار بالطاقة النظيفة وسط أكثر من <strong>90 جزيرة بكر</strong>، هو تجربة فريدة تجمع بين الرفاهية وحماية البيئة.</p>
+                    <br />
+                    <p><strong>س: كلمة أخيرة لمتابعي "صحيفة طويق السياحية"؟</strong></p>
+                    <p><b>سارة المنصور:</b> دليل الوجهات في المملكة اليوم هو الأكثر تنوعاً في المنطقة؛ فالمملكة تقدم التاريخ في <b>العلا والدرعية</b>، والمستقبل في <b>نيوم والبحر الأحمر</b>، والترفيه في قلب المدن، وهذا ما يجعلها وجهة عالمية بامتياز.</p>
+                </div>
+            </section>
+            <p><br/><br/>تحقيق سياحي: "وجهات المملكة 2026".. كيف تحولت السياحة السعودية إلى رقم صعب عالمياً؟</p>
+            <section>
+                <div class="interview-block">
+                    <div>       
+                    <p>إعداد: فريق التحرير</p>
+                    <p>لم يعد السفر إلى المملكة العربية السعودية مجرد زيارة عابرة، بل تحول إلى "دليل وجهات" عالمي يجمع بين التاريخ والمستقبل. التقينا بـ <b>خبراء القطاع السياحي</b> لنرصد كيف نجحت المملكة في تحويل معالمها إلى وجهات تتصدر منصات الحجز العالمية، وماذا تقول الأرقام عن هذا التحول.</p>                    
+                    <br />
+                    <p><strong>س: نبدأ من العاصمة، كيف نجحت الدرعية ووجهة "السمحانية" في إعادة إحياء طين التاريخ بقالب جاذب؟</strong></p>
+                    <p><b>الخبراء:</b> في الرياض، لا يمر السائح بحي <b>"الطريف"</b> بالدرعية دون أن يبدي ذهوله من طريقة الحفاظ على أصالة المعمار النجدي. وسر جاذبية وجهة <b>"السمحانية"</b> يكمن بالتحديد في دمج الحياة المعاصرة بعبق الماضي، حيث تحولت تلك البيوت الطينية إلى مراكز ثقافية ومقاهٍ عالمية تستقطب <strong>آلاف الزوار شهرياً</strong>.</p>      
+                    <br />
+                    <p><strong>س: بالانتقال إلى شمال غرب المملكة، كيف أصبحت "العلا" تتحدث لغة الفن والتاريخ معاً؟</strong></p>
+                    <p><b>الخبراء:</b> <b>العلا</b> تبرز اليوم كـ <i>"أكبر متحف مفتوح في العالم"</i>. وبحسب الإحصائيات الأخيرة لعام <b>2026</b>، فإن استهداف <strong>2 مليون زائر سنوياً</strong> أصبح واقعاً ملموساً بفضل التنوع المذهل in الأنشطة، والربط الذكي بين المواقع الأثرية العريقة في <b>"الحِجر"</b> وبين الفعاليات الفنية العالمية في <b>"قاعة مرايا"</b>.</p>                    
+                    <br />
+                    <p><strong>س: الساحل الغربي يشهد قفزة غير مسبوقة، ما الذي تقدمه "سندالة" ومشاريع "البحر الأحمر" للمشهد العالمي؟</strong></p>
+                    <p><b>الخبراء:</b> هناك قفزة نوعية في مفهوم "السياحة البحرية المستدامة"؛ ففي <b>نيوم</b>، أصبحت جزيرة <b>"سندالة"</b> الوجهة الأولى لليخوت الفاخرة بمرسى عالمي يضم <b>86 رصيفاً</b>. وبالتوازي مع ذلك، يبرز <b>"مشروع البحر الأحمر"</b> كأول وجهة في العالم تعتمد بالكامل على الطاقة المتجددة والنظيفة عبر أكثر من <strong>90 جزيرة بكر</strong>، مما خلق توازناً فريداً بين الرفاهية وحماية البيئة.</p>
+                </div>
+            </section>
+            <section>
+                <div class="quick-guide">
+                    <ul>
+                        <li>
+                            <b>١. العلا: المتحف المفتوح</b><br />* وجهة تاريخية عالمية تقع شمال غرب المملكة، تضم موقع <b>"الحجر"</b> أول موقع سعودي مدرج في <i>منظمة اليونسكو</i>، وتشتهر بتصاميم <b>"قاعة مرايا"</b> الفريدة.<br />* الرقم المميز: تستهدف جذب <strong>2 مليون زائر سنوياً</strong>.<br />
+                        </li>                        
+                        <li>
+                            <b>٢. نيوم: جزيرة سندالة</b><br />* البوابة الأولى لـ <b>"نيوم"</b> على البحر الأحمر، وهي وجهة عالمية للسياحة البحرية الفاخرة التي تجمع بين الطبيعة البكر والتقنية الحديثة.<br />* الرقم المميز: تضم مرسى عالمياً يحتوي على <b>86 رصيفاً</b> لليخوت.<br />                  </li>
+                        <li>
+                            <b>٣. مشروع البحر الأحمر: جنة الجزر</b><br />* وجهة رائدة في <i>"السياحة المتجددة"</i> تدار بالكامل بالطاقة النظيفة، وتوفر تجربة استجمام فريدة وسط الشعاب المرجانية النادرة.<br />* الرقم المميز: تضم الوجهة أكثر من <strong>90 جزيرة بكر</strong>.<br />
+                        </li>
+                        <li>
+                            <b>٤. الدرعية: مهد الدولة</b><br />* الوجهة التاريخية الأبرز في العاصمة الرياض، وتحديداً <b>"حي الطريف التاريخي"</b> الذي يعكس عبق التراث السعودي القديم بأسلوب ملكي فاخر.<br />* الرقم المميز: استقطبت فعالياتها الترفيهية والرياضية <strong>ملايين الزوار عالمياً</strong>.<br />
+                        </li>
+                        <li>
+                            <b>. السمحانية: روح النجدية</b><br />* وجهة تراثية وفنية بالدرعية، أُعيد ترميمها لتقدم تجربة ثقافية مذهلة تجمع بين المقاهي والمطاعم ذات <i>الهوية النجدية العريقة</i> بلمسة معمارية عصرية.  
+                        </li>
+                    </ul>
+                </div>
+
+            </section> 
+            
+
+        </main>
+        <footer>
+            <p>&copy; جميع الحقوق محفوظة - 2026 - صحيفة طويق</p>
+        </footer>
+
+    </body>
+</html>

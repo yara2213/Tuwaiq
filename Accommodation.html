@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>صحيفة طويق - السكن والإقامة</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap');
+            
+            body {
+                background-image: url('https://vid.alarabiya.net/images/2018/10/29/ea02704e-85cc-4700-9b6c-04d7e4777f10/ea02704e-85cc-4700-9b6c-04d7e4777f10.jpg'); 
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+                margin: 0;
+                padding: 40px 10px; 
+                font-family: 'Almarai', sans-serif;
+            }
+            .container { 
+                max-width: 1200px; 
+                margin: auto; 
+                background: white; 
+                padding: 40px; 
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+                border: 1px solid #e0e0e0;
+                border-radius: 12px; 
+            }
+            header {
+                text-align: center; 
+                padding-bottom: 10px; 
+                margin-bottom: 5px;
+            }
+            .sub-header {
+                border-top: 1px solid #8A6240; 
+                border-bottom: 1px solid #8A6240; 
+                padding: 5px 0; 
+                display: flex; 
+                justify-content: space-between; 
+                font-weight: bold; 
+                margin-bottom: 20px;
+            }
+            .sub-header {
+                color:  #4D2D18;
+            }
+            header p {
+                font-family: 'Almarai', sans-serif;
+                color: #4D2D18;
+            }
+            header h1 {
+                font-size: 80px; 
+                margin: 0; 
+                font-family: 'Almarai', sans-serif; 
+                color: #4D2D18;
+            } 
+            header nav {
+                display: flex; 
+                justify-content: center; 
+                gap: 60px; 
+                background: #102820; 
+                padding: 10px; 
+                margin-bottom: 35px;
+            }
+            nav a {
+                color: white; 
+                text-decoration: none; 
+                font-size: 20px; 
+                font-weight: bold;
+            }
+            nav a:hover {
+                color: #cab89c;
+            }
+
+            #Accommodation {
+                margin-top: 40px;
+            }
+
+            .intro-text {
+                font-family: 'Amiri', serif;
+                font-size: 20px;
+                line-height: 1.8;
+                color: #555;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto 40px auto;
+            }
+            .hotels-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 30px;
+                margin-bottom: 40px;
+            }
+
+            .hotel-card {
+                background: #ffffff;
+                border: 1px solid #e8e3e0;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 15px #2A4454;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+            .hotel-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 25px #2A4454;
+            }
+
+            .hotel-img-wrapper {
+                position: relative;
+                width: 100%;
+                height: 230px;
+                overflow: hidden;
+            }
+
+            .hotel-card img {
+                width: 100% !important;
+                height: 100% !important;
+                object-fit: cover;
+                margin: 0 !important;
+                transition: transform 0.5s ease;
+            }
+
+            .hotel-card:hover img {
+                transform: scale(1.06);
+            }
+            .hotel-badge {
+                position: absolute;
+                top: 15px;
+                right: 15px;
+                background: #D47A43;
+                color: white;
+                padding: 4px 12px;
+                font-size: 13px;
+                font-weight: bold;
+                border-radius: 4px;
+            }
+            .hotel-content {
+                padding: 25px;
+            }
+
+            .hotel-card h3 {
+                font-size: 22px;
+                color: #2A4454;
+                margin: 0 0 10px 0;
+            }
+
+            .hotel-desc {
+                font-family: 'Amiri', serif;
+                font-size: 17px;
+                line-height: 1.6;
+                color: #555;
+                margin-bottom: 20px;
+                text-align: justify;
+                height: 80px; 
+                overflow: hidden;
+            }
+
+            .book-btn {
+                display: block;
+                text-align: center;
+                background: #fff;
+                color: #D47A43;
+                border: 1px solid #D47A43;
+                padding: 10px;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 15px;
+                border-radius: 4px;
+                transition: all 0.2s ease;
+            }
+
+            .book-btn:hover {
+                background: #764425;
+                color: #fff;
+            }
+
+            footer {
+                margin-top: 60px; 
+                text-align: center; 
+                padding: 20px;  
+                border-top: 1px solid #D47A43; 
+                color: #777;
+            }
+        </style>
+    </head>
+    <body dir="rtl">
+    <div class="container">
+        <header>
+            <h1>طويق</h1>
+            <p>طويق..لأن لكل وجهة حكاية</p>
+            <div class="sub-header">
+                <span>العدد الأول</span>
+                <span>الثلاثاء، 19 مايو 2026</span>
+            </div>
+             <nav>
+                <a href="index.html">الصفحة الرئيسية</a>
+                <a href="Destinations.html">وجهاتنا</a>
+                <a href="Events.html">الفعاليات</a>
+                <a href="Heritage_Culture.html">تراث وثقافة</a>
+                <a href="News.html">أخبار</a>
+                <a href="Reports.html">تقارير</a>
+                <a href="Articles.html">مقالات</a>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <p class="intro-text">
+                    من المنتجعات الفاخرة المحفورة بين جبال العلا الساحرة، إلى الفنادق التراثية في قلب جدة التاريخية؛ نأخذكم في جولة لاستكشاف أرقى الفنادق والمنتجعات التي تضمن لكم تجربة إقامة استثنائية تجمع بين الضيافة السعودية الأصيلة والفخامة العالمية.
+                </p>
+
+                <h3>أفضل المنتجعات الأيقونية الجديدة بالسعودية</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">جبلي </span>
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/705606826.jpg?k=4214ca79e0af1859299cc3f15d4067ca26c494afaf176fbb48bf7357f6a2e3c7&o=" alt="Desert Rock Resort">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Desert Rock Resort</h3>
+                            <p class="hotel-desc"> تحفة معمارية استثنائية من تصميم "أوبنهايم"، يضم فيلات وأجنحة فاخرة منحوتة بالكامل وبشكل مباشر داخل جبال الجرانيت cliffs والأودية البركانية؛ مصمم ليذوب في البيئة المحيطة به ويمنحك فرصة نادرة للاتصال الجسدي المباشر مع الطبيعة الجبلية العذراء والصحراء المهيبة وسط رفاهية مطلقة.</p>
+                            <a href="https://www.booking.com/hotel/sa/desert-rock.ar.html?aid=2439339&label=msn-zn2XSlXJrM0ZXMc2sWaJww-80058392138110%3Atikwd-80058587324849%3Aloc-216%3Aneo%3Amte%3Alp143177%3Adec%3Acid580963179%3Aagid1280932407217699&sid=567d8d52c34decf42b0b8852b12cfb2d&dest_id=-3095316&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1779178870&srpvid=68e13ab73cb500fa&type=total&ucfs=1&" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> طبيعة فاخرة </span>
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/705589836.jpg?k=c86f15dd2641f68eb248637bd3c92686a62241d550e6f64f382bf9dfda022508&o=" alt="Shebara Resort">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Shebara Resort</h3>
+                            <p class="hotel-desc">  ملاذ فاخر يتألق بفيلات دائرية مستقبلية مصنوعة من الفولاذ المصقول المقاوم للصدأ تعكس لون السماء ومياه البحر الفيروزية فوق شعاب جزيرة شيبارا المرجانية. يعمل المنتجع بالكامل بالطاقة الشمسية، ويوفر فيلات عائمة وشاطئية بمسابح خاصة لتعيش تجربة "الرفاهية الحافية" وسط أنقى النظم البيئية.</p>
+                            <a href="https://www.booking.com/hotel/sa/shebara.ar.html?aid=2439339&label=msn-qO5AR5vbiSAjmj0vxfW3yg-80333270006064%3Atikwd-80333458352664%3Aloc-216%3Aneo%3Amte%3Alp143177%3Adec%3Acid580963179%3Aagid1285330453593607&sid=567d8d52c34decf42b0b8852b12cfb2d&dest_id=-3095316&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1779179111&srpvid=0db23b31e8c10473&type=total&ucfs=1&" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> جبلي </span>
+                            <img src="https://www.hoteliermiddleeast.com/cloud/2022/10/25/amaala-red-sea-global.jpg" alt="AMAALA">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>AMAALA</h3>
+                            <p class="hotel-desc"> الوجهة الاستثنائية الأولى عالمياً المخصصة بالكامل للرفاهية، السياحة العلاجية، والخلود الصحي، تجمع أرقى الفنادق والمنتجعات الصحية العالمية (مثل فورسيزونز وريتز كارلتون و6 سينسيز) حيث تلتقي تلال الجبال الباردة مع الخلجان البحرية البكر لتقديم برامج استشفاء متكاملة ومراكز أبحاث بحرية متطورة.</p>
+                            <a href="https://www.redseaglobal.com/en/portfolio/amaala/" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>الطائف — أجواء باردة ومزارع ومرتفعات</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">منتجع كلاسيكي</span>
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/637047940.jpg?k=67697502f8094c26920dcf70307123dfeceb2b6b102d67a8b55ad3c9bcab8ff8&o=" alt="InterContinental">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>InterContinental Taif</h3>
+                            <p class="hotel-desc"> منتجع كلاسيكي فاخر يقع في منطقة مسرة الهادئة وسط حدائق خضراء شاسعة، يجمع بين الفخامة والأجواء الباردة، ويعد الخيار المثالي للباحثين عن الاسترخاء التام والخدمة الملكية.</p>
+                            <a href="https://www.booking.com/hotel/sa/intercontinental-taif.ar.html?label=gen173nr-10CAsoxAFCFWludGVyY29udGluZW50YWwtdGFpZkgzWARoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4AqySsNAGwAIB0gIkZDVlZTIzYzQtZjBlZS00YTkzLWI2NDktNGEzYjYxZjRlZDQ22AIB4AIB&sid=567d8d52c34decf42b0b8852b12cfb2d&dist=0&keep_landing=1&sb_price_type=total&type=total&chal_t=1779173676722&force_referer=" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> فندق عصري </span>
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/174031720.jpg?k=d59685010eb37b1897e515b87574c10a51336b44c85d93aec60932512c1a5937&o=" alt="Iridium Hotel">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Iridium Hotel Taif</h3>
+                            <p class="hotel-desc">فندق عصري بتصميم مودرن راقٍ، يتميز بموقعه الحيوي في قلب الطائف وإطلالاته البانورامية الساحرة، ويوفر تجربة إقامة ذكية وأنيقة بالقرب من معالم المدينة الحيوية وطرق الشفا والهدا.</p>
+                            <a href="https://www.booking.com/hotel/sa/iridium.ar.html?label=gen173nr-10CAsoxAFCB2lyaWRpdW1IM1gEaMQBiAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALZkrDQBsACAdICJDRiZjVlMGFiLTI5YmQtNGY5Yy1hOTRjLTk4M2ZhMTc2NWZhZtgCAeACAQ&sid=567d8d52c34decf42b0b8852b12cfb2d&dist=0&keep_landing=1&sb_price_type=total&type=total&" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">  منتجع جبلي </span>
+                            <img src="https://www.urtrips.net/wp-content/uploads/2018/11/meral-oasis-resort.jpg" alt="منتجعات الشفا والهدا">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>منتجعات الشفا والهدا</h3>
+                            <p class="hotel-desc"> مجموعة من الأكواخ الريفية والشاليهات الجبلية الخاصة المنتشرة بين أحضان طبيعة الشفا العذراء ومرتفعات الهدا، مصممة بالكامل لتوفير الخصوصية والأجواء العائلية والشبابية الممتعة في مواسم الصيف.</p>
+                            <a href="https://www.booking.com/resorts/city/sa/al-hada.ar.html?msockid=1443bcc70454629212aba828054763be" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>الباحة — غابات وضباب وأكواخ</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> فندق حديث</span>
+                            <img src="https://www.terhalak.com/wp-content/uploads/2022/06/%D9%81%D9%86%D8%AF%D9%82-Swiss-Spirit-Hotel-Suites-Al-Baha-1024x504.jpg" alt="Swiss Spirit Hotel">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Swiss Spirit Hotel & Suites Al Baha</h3>
+                            <p class="hotel-desc">فندق عصري وحديث يتميز بموقعه الاستراتيجي القريب من وسط المدينة والمناطق الطبيعية وغابات الباحة الشاهقة، يوفر أجنحة فندقية واسعة ومريحة تناسب العائلات مع خدمة راقية وأجواء هادئة.</p>
+                            <a href="https://www.luxuryhotelsguides.com/?hotelid=7355759&msclkid=cdaa6ff4c41d1423745e05f8d2f2404d" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> منتجع جبلي   </span>
+                            <img src="https://bahaadmin.baha.gov.sa/Uploads/Images/fab8ad3c-0d7e-44f5-b708-0cc9512363b1_26.jpg" alt="أكواخ الباحة الجبلية">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>أكواخ الباحة الجبلية</h3>
+                            <p class="hotel-desc">تشكيلة ساحرة من الأكواخ الخشبية والشاليهات الريفية المنتشرة بين مرتفعات رغدان وبلجرشي، مصممة بالكامل لتمنحك إطلالات بانورامية مباشرة على مناظر الضباب الكثيف والطبيعة الجبلية الخلابة وسط خصوصية تامة.</p>
+                            <a href="https://www.booking.com/resorts/region/sa/al-baha.ar.html?aid=2439323&label=msn-QQ4HlqtV7neYTM654WSaRQ-80814306433926%3Atikwd-80814495455200%3Aloc-216%3Aneo%3Amte%3Alp143177%3Adec%3Acid580965772%3Aagid1293027036565230&utm_campaign=Saudi%20Arabia&utm_medium=cpc&utm_term=QQ4HlqtV7neYTM654WSaRQ&msclkid=529e1e79c96815b1e9b87475de22bd6f&utm_source=bing&utm_content=R%3A13717-al-baha&keep_landing=1&sid=567d8d52c34decf42b0b8852b12cfb2d" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">  منتجع جبلي </span>
+                            <img src="https://sffar.net/wp-content/uploads/2018/12/Img-1db25446-f.jpg" alt="منتجعات غابة رغدان">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>منتجعات غابة رغدان</h3>
+                            <p class="hotel-desc"> منتجعات ومجمعات سكنية متميزة تقع على أطراف غابة رغدان الشهيرة، تضمن لزوارها الاستمتاع بالأجواء الباردة العليلة طوال الصيف، وتوفر وصولاً سهلاً لمسارات المشي الطبيعية والأنشطة والفعاليات العائلية الممتعة.</p>
+                            <a href="https://www.booking.com/resorts/city/sa/al-bahah.ar.html?aid=2439383&label=msn-4OdjoYp7ODZs2zVjaid0Tg-80333271726887%3Atikwd-80333460675145%3Aloc-216%3Aneo%3Amte%3Alp143177%3Adec%3Acid580977833%3Aagid1285330462225319&utm_campaign=Resorts%20-%20Saudi%20Arabia&utm_medium=cpc&utm_term=4OdjoYp7ODZs2zVjaid0Tg&msclkid=3253ef0cafe814bf96928500b83dc73b&utm_source=bing&utm_content=Al%20Baha%20-%20UFI%3A-3091453&keep_landing=1&sid=567d8d52c34decf42b0b8852b12cfb2d" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>الأحساء — الواحات والمنتجعات الريفية</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> بطابع تراثي </span>
+                            <img src="https://digital.ihg.com/is/image/ihg/intercontinental-al-ahsa-9056887795-2x1" alt="InterContinental Al Ahsa">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>InterContinental Al Ahsa</h3>
+                            <p class="hotel-desc"> فندق فخم مصمم بطابع قصر قلعة قديمة يجسد التراث الإحسائي العريق، يقع بموقع حيوي قريب من وسط المدينة وأسواقها التقليدية مثل سوق القيصرية، ويضم مطاعم فاخرة ومنتجعاً صحياً مثالياً للاسترخاء.</p>
+                            <a href="https://www.guestreservations.com/al-ahsa-grand-hotel-hofuf/booking?utm_source=microsoft&utm_medium=cpc&utm_campaign=555791645&msclkid=d268aa24af4715214d1cc028b773744b" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> عصري </span>
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/130308998.jpg?k=d7bc044f70a0be649660e6e05374b44a4bca4e54467cb99291cb97f7ec1a08e9&o=" alt="Somewhere Hotel">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Somewhere Hotel Al Ahsa</h3>
+                            <p class="hotel-desc">خيار فندقي عصري وأنيق ذو فئة 5 نجوم، يوفر غرفاً مريحة ومرافق متكاملة من مسبح ونادٍ رياضي، ويتميز بموقع ممتاز يخدم العائلات ورجال الأعمال الباحثين عن تجربة إقامة مريحة وعملية قلب الأحساء.</p>
+                            <a href="https://www.booking.com/searchresults.ar.html?aid=2439339&label=msn-V8bFe6EHUTIXU7hoaKDHMQ-80883025566644%3Atikwd-80883215793885%3Aloc-216%3Aneo%3Amte%3Alp143177%3Adec%3Acid580963227%3Aagid1294126546448447&utm_medium=cpc&utm_content=3108107%20-%20Somewhere%20Bliss%20Hotel%20Al%20Ahsa&utm_campaign=Hotel%20-%20Saudi%20Arabia%20-%20Al%20Hofuf%20-%20UFI%3A-3091837&utm_term=V8bFe6EHUTIXU7hoaKDHMQ&msclkid=e020336eb912118a6e4f5962a18d470d&utm_source=bing&highlighted_hotels=3108107&redirected=1&city=-3091837&hlrd=no_dates&source=hotel&expand_sb=1&keep_landing=1&sid=567d8d52c34decf42b0b8852b12cfb2d" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> أجواء التراثية </span>
+                            <img src="https://goldenhost.co/blog/wp-content/uploads/2024/07/DzEzVplQpvrJBD6keGYmq7694JDmD96g.jpeg" alt="منتجعات الواحات الريفية">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>منتجعات الواحات الريفية</h3>
+                            <p class="hotel-desc"> مزارع ريفية خاصة ومنتجعات ساحرة تتغلغل بين ملايين أشجار النخيل في أكبر واحة مستقلة بالعالم؛ تمنح زوارها تجربة مختلفة للعيش وسط الطبيعة البكر، بجانب العيون المائية التراثية، والأجواء الأحسائية الشعبية الأصيلة.</p>
+                            <a href="https://www.luxuryhotelsguides.com/?ufi=900040985&lang=ar&msclkid=fc706fe2138e15b37abf05ee0b7d2381" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>الرياض — منتجعات فخمة وريفية</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> فاخر </span>
+                            <img src="https://media.radissonhotels.net/image/nofa-riyadh-a-radisson-collection-resort/exterior/16256-122234-f72106140_4K.jpg?impolicy=GalleryLightboxFullscreen" alt="Nofa Riyadh">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Nofa Riyadh, A Radisson Collection Resort</h3>
+                            <p class="hotel-desc">منتجع سفاري فاخر وتجربة أفريقية استثنائية خارج صخب المدينة، يضم فيلات وأكواخاً خشبية أنيقة تطل على مساحات طبيعية شاسعة تعيش فيها الحيوانات البرية، ويحتوي على ملعب غولف عالمي ومركز لركوب الخيل</p>
+                            <a href="https://www.radissonhotels.com/en-us/hotels/radisson-collection-riyadh-nofa-resort?facilitatorId=RHGSEM&cid=a%3Aps+b%3Abng+c%3Aemea+i%3Abrand+e%3Arco+d%3Amea+r%3Abrt+f%3Aen-US+g%3Aho+h%3ASARUHNOF+v%3Acf&gclid=4408568f9460149acf473c838d351807&gclsrc=3p.ds&msclkid=4408568f9460149acf473c838d351807&utm_source=bing&utm_medium=cpc&utm_campaign=MS_MEA_CR_EMEA_rh_Brand_Multiple_Multiple-Grouped_EN_PH%26EX_Multiple_T2&utm_term=Nofa+Riyadh+Radisson+Collection+Resort&utm_content=MS_MEA_CR_MEA_rc_Brand_Riyadh_SARUHNOF_EN_PH%26EX_Saudi+Arabia" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> فاخر </span>
+                            <img src="https://cache.marriott.com/content/dam/marriott-renditions/RUHRZ/ruhrz-pool-0011-hor-pano.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1600px:*" alt="The Ritz-Carlton Riyadh">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>The Ritz-Carlton Riyadh</h3>
+                            <p class="hotel-desc"> أحد أفخم الفنادق والقصور الملكية في العاصمة، يتميز بتصميمه المعماري المهيب وبواباته المحاطة بأشجار الزيتون العتيقة، ويوفر غرفاً فخمة ومطاعم عالمية راقية ومرافق صحية متكاملة تقدم أعلى مستويات الخدمة الضيافية.</p>
+                            <a href="https://www.ritzcarlton.com/en/hotels/ruhrz-the-ritz-carlton-riyadh/overview/" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> فاخر </span>
+                            <img src="https://glamping-resort.hotels-saudi-arabia.com/data/Pics/OriginalPhoto/15459/1545959/1545959890/glamping-resort-riyadh-pic-4.JPEG" alt="مخيمات وGlamping الرياض">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>مخيمات وGlamping الرياض</h3>
+                            <p class="hotel-desc"> تجربة تخييم فاخرة (جلامبنج) تجمع بين روعة الصحراء ووسائل الراحة العصرية، تنتشر بكثرة في منطقتي الثمامة وبنبان وتوفر خياماً وقباباً مجهزة بالكامل مع جلسات شتوية وفعاليات صحراوية ممتعة تناسب العائلات.</p>
+                            <a href="https://glamping-resort.hotels-saudi-arabia.com/ar/" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>جازان وفرسان — بحر وجزر</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">فاخر</span>
+                            <img src="https://images.getaroom-cdn.com/image/upload/s--C4jTtmlU--/c_limit,e_improve,fl_lossy.immutable_cache,h_940,q_auto:good,w_940/v1709238862/8b9b2c1b13729d81f4b195ee8b7d6591e3cbd8da?_a=BACAEuEv&atc=e7cd1cfa" alt="Novotel Jazan">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>Novotel Jazan</h3>
+                            <p class="hotel-desc">فندق فخم من فئة 5 نجوم يتميز بموقع استثنائي مباشر على الواجهة البحرية والكورنيش الشمالي لجازان، يوفر غرفاً معاصرة وأنيقة بإطلالات ساحرة على البحر، ويعد خياراً مثلياً للعائلات بفضل مطاعمه المتنوعة ومسبحه الخارجي المريح.</p>
+                            <a href="https://www.guestreservations.com/novotel-jazan-hotel/booking?utm_source=microsoft&utm_medium=cpc&utm_campaign=555791645&msclkid=695bcf0180ae1903c1a2a50d9af767e5" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> طبيعة </span>
+                            <img src="https://cdn.al-ain.com/lg/images/2022/11/28/62-131904-best-tourist-places-jizan-3.jpeg" alt="جزر فرسان">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>جزر فرسان</h3>
+                            <p class="hotel-desc">تمنحك جزر فرسان واحدة من أجمل التجارب البحرية الطبيعية البكر في المملكة، وتعد ملاذاً استثنائياً لمحبي الغوص والاسترخاء وسط الحياة البحرية والشواطئ الهادئة، مع توفر خيارات إقامة محلية مريحة تعكس بساطة وتراث الجزيرة.</p>
+                            <a href="https://www.booking.com/resorts/city/sa/farasan.ar.html?aid=2439323&label=msn-Pxy4vYioCCrwi2OShq9CxA-80401990306589%3Atikwd-80402178521357%3Aloc-216%3Aneo%3Amte%3Alp143177%3Adec%3Acid580965772%3Aagid1286429966758680&utm_campaign=Saudi%20Arabia&utm_medium=cpc&utm_term=Pxy4vYioCCrwi2OShq9CxA&msclkid=a3cc46acd19c1aff27f62ca0cb65c9fe&utm_source=bing&utm_content=Farasan%20-%20UFI%3A-3094692&keep_landing=1&sid=567d8d52c34decf42b0b8852b12cfb2d" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">فاخر</span>
+                            <img src="https://travelerindex.net/wp-content/uploads/2024/02/%D8%A7%D9%81%D8%B6%D9%84-%D9%85%D9%86%D8%AA%D8%AC%D8%B9%D8%A7%D8%AA-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86.webp" alt="منتجعات الشواطئ بجازان">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>منتجعات الشواطئ بجازان</h3>
+                            <p class="hotel-desc">منتجعات وشاليهات شاطئية راقية تتربع على ضفاف الساحل، تتميز بمياهها الدافئة الصافية وأجوائها البحرية الهادئة، توفر فيلات مستقلة مطلة على البحر ومسابح خارجية وخدمات ترفيهية متكاملة تضمن تجربة استجمام مميزة لجميع أفراد العائلة.</p>
+                            <a href="https://ar.tripadvisor.com/HotelsList-Jizan_Province-Beachfront-Resort-zfp15969110.html" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>تبوك وضباء والوجه — سواحل بكر</h3>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">طبيعة </span>
+                            <img src="https://almjra.com/wp-content/uploads/2022/08/%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%84-%D8%B6%D8%A8%D8%A7%D8%A1.jpg" alt="منتجعات ضباء">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>منتجعات ضباء</h3>
+                            <p class="hotel-desc">خيارات إقامة شاطئية متميزة تمتد على سواحل ضباء وشارما، تشتهر بشواطئها الفيروزية الصافية ورمالها البيضاء الناعمة، وتتميز بقربها الجغرافي الاستراتيجي من كبرى مشاريع نيوم والبحر الأحمر، مما يمنح زوارها تجربة استجمام تجمع بين الهدوء والمستقبل.</p>
+                            <a href="https://sa.wego.com/hotels/saudi-arabia/duba-117968" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge"> طبيعة </span>
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/587768772.jpg?k=1f631779dd1a9f72391483c2c2b6dde1f87ff5d50ac54ccbfd9efa6f6774d157&o=" alt="الوجه">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>الوجه</h3>
+                            <p class="hotel-desc"> شاليهات وفنادق تقع في قلب مدينة الوجه الساحلية الهادئة، والتي تُلقب بـ "مالديف السعودية" بفضل شواطئها البكر وجزرها المرجانية الساحرة؛ تضمن للزوار تجارب بحرية استثنائية من غوص وصيد واستكشاف وسط أجواء هادئة ومريحة.</p>
+                            <a href="https://www.booking.com/searchresults.ar.html?aid=357028&label=bin859jc-10CAsoxAFCGHRhai1hbC13YWpoLWZuZHEtdGotbHdqaEgBWANoxAGIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4ApO4sNAGwAIB0gIkMzBjOWMxYTktNTMwOS00YjIzLWIwODgtZGI3N2JiNDRhMGUx2AIB4AIB&highlighted_hotels=10724528&redirected=1&city=-3092640&hlrd=user_sh&source=hotel&expand_sb=1&keep_landing=1&sid=567d8d52c34decf42b0b8852b12cfb2d" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <div class="hotel-img-wrapper">
+                            <span class="hotel-badge">منتجع جبلي </span>
+                            <img src="https://www.wujhat.com/wp-content/uploads/2020/07/Tabuk-luxury-chalets-800x533.jpg" alt="تبوك الجبلية">
+                        </div>
+                        <div class="hotel-content">
+                            <h3>تبوك الجبلية</h3>
+                            <p class="hotel-desc"> مجمعات وشاليهات ريفية حديثة بدأت تنتشر وتتوسع تدريجياً حول المناطق الجبلية والباردة في منطقة تبوك، وتعتبر ملاذاً مثالياً للاستمتاع بالأجواء المعتدلة والنسائم الباردة صيفاً، ومتابعة تساقط الثلوج الفريد شتاءً على قمم الجبال المحيطة.</p>
+                            <a href="https://www.almosafer.com/ar/%D8%B4%D8%A7%D9%84%D9%8A%D9%87%D8%A7%D8%AA/%D8%B3%D8%A7%D9%81%D8%B1/sa-%D8%B4%D8%A7%D9%84%D9%8A%D9%87%D8%A7%D8%AA-%D8%AA%D8%A8%D9%88%D9%83" class="book-btn">استكشف وتفقد التوافر ←</a>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; جميع الحقوق محفوظة - 2026 - صحيفة طويق</p>
+        </footer>
+    </body>
+</html>
